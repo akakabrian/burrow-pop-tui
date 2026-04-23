@@ -1,0 +1,90 @@
+/* Dig Dug TUI stylesheet. Left: playfield. Right: status + controls + log. */
+
+Screen {
+    layout: horizontal;
+    background: rgb(6,6,8);
+}
+
+#left {
+    width: 1fr;
+    height: 100%;
+    padding: 0 1;
+}
+
+#right {
+    width: 34;
+    height: 100%;
+    border-left: heavy rgb(40,40,48);
+    padding: 0 1;
+}
+
+PlayfieldView {
+    height: 1fr;
+    width: 100%;
+    background: rgb(8,6,10);
+}
+
+#flash {
+    height: 1;
+    content-align: left middle;
+    color: rgb(220,220,220);
+    background: rgb(18,18,24);
+    padding: 0 1;
+}
+
+StatusPanel, ControlsPanel {
+    height: auto;
+    width: 100%;
+    padding: 1 1;
+    background: rgb(14,12,18);
+    border: solid rgb(40,40,48);
+    margin-bottom: 1;
+}
+
+#log {
+    height: 1fr;
+    width: 100%;
+    background: rgb(12,10,14);
+    border: solid rgb(40,40,48);
+    color: rgb(190,190,200);
+}
+
+Header {
+    background: rgb(22,18,28);
+    color: rgb(220,220,235);
+}
+
+Footer {
+    background: rgb(22,18,28);
+    color: rgb(180,180,200);
+}
+
+HelpScreen, PauseScreen, GameOverScreen {
+    align: center middle;
+}
+
+#help-panel {
+    width: 60;
+    height: 22;
+    background: rgb(16,14,22);
+    border: heavy rgb(120,90,160);
+    padding: 1 2;
+}
+
+#pause-panel {
+    width: 40;
+    height: 9;
+    background: rgb(16,14,22);
+    border: heavy rgb(255,220,80);
+    content-align: center middle;
+    padding: 1 2;
+}
+
+#gameover-panel {
+    width: 50;
+    height: 11;
+    background: rgb(30,14,14);
+    border: heavy rgb(255,100,80);
+    content-align: center middle;
+    padding: 1 2;
+}
