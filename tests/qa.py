@@ -124,7 +124,8 @@ async def s_rock_wobbles_then_falls(app, pilot):
     for _ in range(E.ROCK_WOBBLE_TICKS + 1):
         g.tick(E.ACT_NONE)
     # Rock should have begun falling (or already gone).
-    assert g.rock_at(2, 0) is None or g.rock_at(2, 0).state in ("falling", "crumbling")
+    rock_after = g.rock_at(2, 0)
+    assert rock_after is None or rock_after.state in ("falling", "crumbling")
 
 
 async def s_pump_inflates_enemy(app, pilot):
