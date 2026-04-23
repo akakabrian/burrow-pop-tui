@@ -25,6 +25,7 @@ from textual.strip import Strip
 from textual.widget import Widget
 from textual.widgets import Footer, Header, RichLog, Static
 
+from . import rl_hooks
 from . import tiles
 from . import engine as E
 from .engine import (
@@ -403,6 +404,25 @@ class DigDugApp(App):
         self.game.lives = 3
         self.game.game_over = False
         self._refresh_all()
+
+
+    # --- RL exposure (side-effect-free) -------------------------------
+
+    def game_state_vector(self):
+        return rl_hooks.state_vector(self.game)
+
+    def game_reward(self, prev_score: int, prev_alive: bool) -> float:
+        return rl_hooks.compute_reward(prev_score, prev_alive, self.game)
+
+    def is_terminal(self) -> bool:
+        return rl_hooks.is_terminal(self.game)
+
+    def reset_game(self) -> None:
+        if self.game is not None:
+            self.game.reset_round()
+            self.game.game_over = False
+            self.game.round_clear = False
+            self._pending_action = ACT_NONE
 
 
 def run(round_number: int = 1, tick_rate: float = 0.12) -> None:
