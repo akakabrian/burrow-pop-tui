@@ -1,4 +1,7 @@
 # burrow-pop-tui
+
+> Inspired by Dig Dug (1982, Namco). Trademarks belong to their respective owners. Unaffiliated fan project.
+
 Dig. Pump. Boom.
 
 ![Hero](screenshots/hero.svg)
