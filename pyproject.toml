@@ -1,5 +1,5 @@
 [project]
-name = "dig-dug-tui"
+name = "burrow-pop-tui"
 version = "0.1.0"
 description = "Clean-room terminal reimplementation of the 1982 arcade Dig Dug."
 requires-python = ">=3.10"
@@ -12,7 +12,7 @@ requires = ["setuptools"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
-packages = ["dig_dug_tui"]
+packages = ["burrow_pop_tui"]
 
 [tool.setuptools.package-data]
-dig_dug_tui = ["tui.tcss"]
+burrow_pop_tui = ["tui.tcss"]

@@ -1,4 +1,4 @@
-# dig-dug-tui
+# burrow-pop-tui
 Dig. Pump. Boom.
 
 ![Hero](screenshots/hero.svg)
@@ -15,8 +15,8 @@ Tunnel through dirt. Pump a Pooka until it pops. Drop a rock on a Fygar. Clean-r
 
 ## Install & Run
 ```bash
-git clone https://github.com/akakabrian/dig-dug-tui
-cd dig-dug-tui
+git clone https://github.com/akakabrian/burrow-pop-tui
+cd burrow-pop-tui
 make
 make run
 ```

@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
-"""Entry point for dig-dug-tui."""
+"""Entry point for burrow-pop-tui."""
 
 from __future__ import annotations
 
 import argparse
 import sys
 
-from dig_dug_tui.app import run
-from dig_dug_tui.rounds import ROUNDS
+from burrow_pop_tui.app import run
+from burrow_pop_tui.rounds import ROUNDS
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(
-        prog="dig-dug-tui",
+        prog="burrow-pop-tui",
         description="Terminal Dig Dug — clean-room reimplementation (1982).",
     )
     ap.add_argument("--round", "-r", type=int, default=1,

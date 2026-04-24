@@ -13,8 +13,8 @@ import asyncio
 import sys
 from pathlib import Path
 
-from dig_dug_tui import engine as E
-from dig_dug_tui.app import DigDugApp
+from burrow_pop_tui import engine as E
+from burrow_pop_tui.app import DigDugApp
 
 OUT = Path(__file__).resolve().parent / "out"
 OUT.mkdir(exist_ok=True)
@@ -47,7 +47,7 @@ async def _playtest() -> int:
         # 3. Park Dig Dug next to a Pooka in a controlled sandbox.
         # Easier than navigating round 1: swap the game to a tight
         # layout and verify pump + pop + score delta from zero.
-        from dig_dug_tui.engine import Game, RoundDef
+        from burrow_pop_tui.engine import Game, RoundDef
         layout = [
             "        ",
             " D P    ",
@@ -76,7 +76,7 @@ async def _playtest() -> int:
         await pilot.press("p")
         await pilot.pause()
         # Screen stack should now contain PauseScreen.
-        from dig_dug_tui.screens import PauseScreen
+        from burrow_pop_tui.screens import PauseScreen
         assert any(isinstance(s, PauseScreen) for s in app.screen_stack), \
             "pause screen did not open"
         app.save_screenshot(str(OUT / "playtest_04_paused.svg"))

@@ -1,4 +1,4 @@
-# dig-dug-tui screenshots
+# burrow-pop-tui screenshots
 
 ![hero](hero.svg)
 

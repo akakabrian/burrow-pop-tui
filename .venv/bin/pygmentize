@@ -1,4 +1,4 @@
-#!/home/brian/AI/projects/tui-games/dig-dug-tui/.venv/bin/python3
+#!/home/brian/AI/projects/tui-games/burrow-pop-tui/.venv/bin/python3
 # -*- coding: utf-8 -*-
 import re
 import sys

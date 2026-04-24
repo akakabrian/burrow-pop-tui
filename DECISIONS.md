@@ -166,12 +166,12 @@ Progression wraps with increased enemy speed after round 4.
 ## Target layout
 
 ```
-dig-dug-tui/
+burrow-pop-tui/
 ├── dig_dug.py                 # entry: argparse → run(...)
 ├── pyproject.toml
 ├── Makefile
 ├── DECISIONS.md               # this file
-├── dig_dug_tui/
+├── burrow_pop_tui/
 │   ├── __init__.py
 │   ├── engine.py              # Game class, tick loop, enemy AI, rocks
 │   ├── rounds.py              # round layouts

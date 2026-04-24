@@ -1,4 +1,4 @@
-"""RL exposure hooks for dig-dug-tui.
+"""RL exposure hooks for burrow-pop-tui.
 
 State vector (flat float32, 32*20 + 6 = 646 dims truncated — too big.
 We use a downsampled grid channel: actual engine is ~32*20 but we just

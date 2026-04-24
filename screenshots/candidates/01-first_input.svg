@@ -1,50 +1,49 @@
- ⭘                                                            Dig Dug TUI — Round 1 — First Dig
-                                                                                                                              ┃ ┌─────────────────────────────┐
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │ DIG  DUG                    │
-                                                                                                                              ┃ │ Score        0              │
-                                                                                                                              ┃ │ Lives   ►►►                 │
-                                                                                                                              ┃ │ Round   1                   │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │ Pooka   2  ◉                │
-                                                                                                                              ┃ │ Fygar   1  ◈                │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ └─────────────────────────────┘
-                                                                                                                              ┃
-                                                                                                                              ┃ ┌─────────────────────────────┐
-                                                                                                                              ┃ │                             │
-                                               ▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒                                               ┃ │ Controls                    │
-                                               ▒▓▒▓◉▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒◉▒▓▒▓                                               ┃ │   arrows / hjkl move / dig  │
-                                               ▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒                                               ┃ │   space / z     pump        │
-                                               ···▓▒▓▒▓▒▓▒▓▒▓▒▓·►▒▓▒▓▒▓▒▓▒▓▒▓··                                               ┃ │   p             pause       │
-                                               ▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒                                               ┃ │   r             retry       │
-                                               ▒▓●▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓                                               ┃ │   ?             help        │
-                                               ▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒                                               ┃ │   q             quit        │
-                                               ·········▓▒▓▒▓▒▓▒▓▒▓▒▓▒·········                                               ┃ │                             │
-                                               ▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒                                               ┃ │                             │
-                                               ▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓                                               ┃ └─────────────────────────────┘
-                                               ▓▒▓▒▓▒▓▒●▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒·▒▓▒▓▒▓▒                                               ┃
-                                               ·······▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓··········                                               ┃ ┌─────────────────────────────┐
-                                               ▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒                                               ┃ │▶ Round 1 — First Dig (2 Po  │
-                                               ▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓                                               ┃ │                             │
-                                               ▓▒▓▒▓▒▓▒◈▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒                                               ┃ │                             │
-                                               ···▓▒▓▒▓▒▓▒▓▒▓▒▓············▒··▓                                               ┃ │                             │
-                                               ▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒                                               ┃ │                             │
-                                               ▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓                                               ┃ │                             │
-                                               ▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒                                               ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                             │
-                                                                                                                              ┃ │                  ▎          │
-                                                                                                                              ┃ └─────────────────────────────┘
- space pump  p pause  r retry  ? help  q quit                                                                                                       ▏^p palette
+Traceback (most recent call last):
+  File "/home/brian/AI/projects/tui-games/burrow-pop-tui/dig_dug.py", line 9, in <module>
+    from burrow_pop_tui.app import run
+  File "/home/brian/AI/projects/tui-games/burrow-pop-tui/burrow_pop_tui/app.py", line 28, in <module>
+    from . import rl_hooks
+  File "/home/brian/AI/projects/tui-games/burrow-pop-tui/burrow_pop_tui/rl_hooks.py", line 29, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+^[[C
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

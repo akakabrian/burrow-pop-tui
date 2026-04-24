@@ -1,4 +1,4 @@
-"""Headless QA driver for dig-dug-tui.
+"""Headless QA driver for burrow-pop-tui.
 
 Runs each scenario in a fresh DigDugApp via App.run_test(), captures an
 SVG screenshot, and reports pass/fail. Exit code = number of failures.
@@ -16,10 +16,10 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Awaitable, Callable
 
-from dig_dug_tui.app import DigDugApp
-from dig_dug_tui import engine as E
-from dig_dug_tui.engine import Game, RoundDef
-from dig_dug_tui.rounds import ROUNDS, round_by_number
+from burrow_pop_tui.app import DigDugApp
+from burrow_pop_tui import engine as E
+from burrow_pop_tui.engine import Game, RoundDef
+from burrow_pop_tui.rounds import ROUNDS, round_by_number
 
 OUT = Path(__file__).resolve().parent / "out"
 OUT.mkdir(exist_ok=True)
@@ -456,7 +456,7 @@ async def s_reset_round_preserves_score(app, pilot):
 async def s_perf_100_ticks_under_budget(app, pilot):
     """Round 1 at 3 pooka/fygar ticks 100 times in well under a second."""
     import time
-    from dig_dug_tui.rounds import round_by_number
+    from burrow_pop_tui.rounds import round_by_number
     rd = round_by_number(1)
     g = Game.from_round(rd)
     t0 = time.perf_counter()
